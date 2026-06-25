@@ -63,6 +63,37 @@ public class stepdefclass {
 	public void user_clicks_on_the_search_button() throws InterruptedException {
 	   pg.searchbutton1();
 	}
+	
+	@When("select train option")
+	public void select_train_option() throws InterruptedException 
+	{
+	    pg.select_train_option();
+		
+	}
+	
+	@When("user enters the Enter origin city")
+	public void user_enters_the_enter_origin_city() throws InterruptedException {
+		
+	    pg.user_enters_the_enter_origin_city1();
+	}
+
+	@When("user selects the Enter origin city from the suggestion list")
+	public void user_selects_the_enter_origin_city_from_the_suggestion_list() throws InterruptedException {
+		
+	   pg.user_selects_the_enter_origin_city_from_the_suggestion_list1();
+	}
+
+	@When("user enters the Enter destination city")
+	public void user_enters_the_enter_destination_city() throws InterruptedException {
+		
+		pg.user_enters_the_enter_destination_city();
+	    
+	}
+	@When("user selects the Enter destination city from the suggestion list")
+	public void user_selects_the_enter_destination_city_from_the_suggestion_list() throws InterruptedException {
+		
+	  pg.user_selects_the_enter_destination_city_from_the_suggestion_list();
+	}
 
 
 }

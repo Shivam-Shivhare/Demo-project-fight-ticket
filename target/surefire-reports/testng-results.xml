@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-25T17:03:12 IST" name="Surefire suite" finished-at="2026-06-25T17:05:43 IST" duration-ms="150527">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:Runner.TestRunner@6193932a]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2026-06-25T17:03:12 IST" name="Surefire test" finished-at="2026-06-25T17:05:43 IST" duration-ms="150527">
+      <class name="Runner.TestRunner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:Runner.TestRunner@6193932a]" started-at="2026-06-25T17:03:12 IST" name="setUpClass" finished-at="2026-06-25T17:03:13 IST" duration-ms="530" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@3b7ff809]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:Runner.TestRunner@6193932a]" started-at="2026-06-25T17:03:13 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-06-25T17:05:37 IST" duration-ms="144161" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["User searches for  ticket"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Book train Ticket"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:Runner.TestRunner@6193932a]" started-at="2026-06-25T17:03:13 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-06-25T17:05:43 IST" duration-ms="149919" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["User searches for a flight ticket"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Book Flight Ticket"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:Runner.TestRunner@6193932a]" started-at="2026-06-25T17:05:43 IST" name="tearDownClass" finished-at="2026-06-25T17:05:43 IST" duration-ms="39" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- Runner.TestRunner -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>

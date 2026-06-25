@@ -9,6 +9,8 @@ import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
 
+import io.cucumber.java.en.When;
+
 public class Pageclass1 {
 	
 	WebDriver currentdriver;
@@ -27,6 +29,15 @@ public class Pageclass1 {
 	@FindBy(xpath = "//p[text()='1 Traveller,  Economy']") WebElement addtraveller;
 	@FindBy(xpath = "(//button[@data-testid='2'])[1]") WebElement selecttraveller;
 	@FindBy(xpath = "//button[text()='Search']") WebElement searchbutton;
+	
+	//-------------------------------------------------------------------------------------------------------
+	@FindBy(xpath = "(//p[text()='Trains'])[2]") WebElement train; 
+	@FindBy(xpath = "//input[@placeholder='Enter Origin']") WebElement origin;
+	@FindBy(xpath= "//p[text()='Shikohabad Jn (SKB)']") WebElement origin1;
+	@FindBy(xpath = "//input[@placeholder='Enter Destination']") WebElement origin2;
+	@FindBy(xpath = "//p[text()='New Delhi (NDLS)']") WebElement origin3;
+	
+	
 	
 	public void popup1() throws InterruptedException
 	{
@@ -55,9 +66,9 @@ public class Pageclass1 {
 	public void calender1(String expMon,String expdate) throws InterruptedException
 	{
 		Thread.sleep(1000);
-		calender.click();
+	//	calender.click();
 		
-		currentdriver.findElement(By.xpath("//p[text()='Departure']")).click();
+		//currentdriver.findElement(By.xpath("//p[text()='Departure']")).click();
 		while(true) {
 		
 		String actmonth=currentdriver.findElement(By.xpath("//span[@class='react-calendar__navigation__label__labelText react-calendar__navigation__label__labelText--from']")).getText();
@@ -97,6 +108,51 @@ public class Pageclass1 {
 	{
 		Thread.sleep(1000);
 		searchbutton.click();
+	}
+	 
+	
+	public void select_train_option() throws InterruptedException
+	{
+		Thread.sleep(1000);
+	    train.click();
+		
+	}
+     public void user_enters_the_enter_origin_city1() throws InterruptedException 
+     {
+    	 Thread.sleep(1000);
+    	 origin.click();		
+ 	    origin.sendKeys("SKB");
+ 		String s1=origin.getAttribute("placeholder");		
+ 		System.out.println(s1);
+	    
+	 }
+
+	
+	public void user_selects_the_enter_origin_city_from_the_suggestion_list1() throws InterruptedException {
+		Thread.sleep(1000);
+		String s11=origin1.getText();
+		origin1.click();
+		System.out.println(s11);
+	   
+	}
+
+	
+	public void user_enters_the_enter_destination_city() throws InterruptedException {
+		Thread.sleep(2000);
+		origin2.click();
+		 origin2.sendKeys("NDLS");
+		String s3=origin2.getAttribute("placeholder");
+		System.out.println(s3);
+		
+	    
+	}
+	
+	public void user_selects_the_enter_destination_city_from_the_suggestion_list() throws InterruptedException {
+		Thread.sleep(1000);			
+		String s12=origin3.getText();
+		origin3.click();
+		System.out.println(s12);
+	  
 	}
 	
 	
